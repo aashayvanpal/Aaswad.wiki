@@ -1,1 +1,1 @@
-Welcome to the Aaswad wiki!
+Welcome to the Aaswad wiki2!
